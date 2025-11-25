@@ -1,4 +1,4 @@
-import { imgGemini25FlashImagePreviewAProfessionalBusinesswomanGivingASeminarToCorporateClientsInAModernC0 } from "./imports/svg-sv6dg";
+import { imgGemini25FlashImagePreviewAProfessionalBusinesswomanGivingASeminarToCorporateClientsInAModernC0 } from "../imports/svg-sv6dg";
 
 export function WhyWorkWithMe() {
   const reasons = [

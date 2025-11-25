@@ -1,6 +1,6 @@
 import { Sparkles } from "lucide-react";
 import img873983 from "figma:asset/daccb63ca2194fe918d13a848f57148d27206835.png";
-import { img873982 } from "./imports/svg-5qbxy";
+import { img873982 } from "../imports/svg-5qbxy";
 
 export function Roadblocks() {
   const roadblocks = [
